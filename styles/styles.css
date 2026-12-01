@@ -51,3 +51,20 @@ footer { background-color: #FFFFCC;
 main img { float: right;
               padding: 20px;
 }
+
+input[type="range"] {
+	accent-color: #fcd881
+}
+#countdown {
+    background-color: #14213d;
+    color: white;
+    text-align: left;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+#timer {
+    font-size: 14px;
+}
